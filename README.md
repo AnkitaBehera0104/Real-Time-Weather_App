@@ -2,7 +2,7 @@
 A simple React application that fetches real-time weather data using an external API. This project helped me understand how frontend and backend communicate while working with APIs.
 
 
-<h2>🚀 Features</h2>
+<h2> Features</h2>
 
 Fetches weather data based on city name
 
@@ -21,7 +21,7 @@ Weather API
 Axios (for API requests)
 CSS
 
-<h2>📦 Installation & Setup</h2>
+<h2> Installation & Setup</h2>
 
 1. Clone the repository
   git clone https://github.com/Vishal-Kumar2006/WeatherApp
@@ -60,15 +60,15 @@ npm install
 4. Run the app
   npm run dev
 
-🌎 API Usage
+API Usage
 This project uses Open Weather Map API to fetch weather data. To use this app just click here: 
 
-📸 Screenshots
+Screenshots
 <img width="958" alt="image" src="https://github.com/user-attachments/assets/a280b359-2175-45d8-a413-1fdb5b52ee98" />
 <img width="929" alt="image" src="https://github.com/user-attachments/assets/5096e0b6-4fc0-439e-8c64-6aebf94a48b2" />
-
-🔥 Future Improvements
+Future Improvements
 1. Add a search history feature
 2. Implement a dark mode
 3. Display weather forecast for upcoming days
 
+made with love by Ankita
